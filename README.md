@@ -18,4 +18,25 @@ I'm a full-stack software engineer building cloud-native applications with Java 
 ---
 
 <!--START_SECTION:readmeMetrics-->
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+No Activity Tracked This Week
+```
+
+**I Mostly Code in TeX** 
+
+```text
+TypeScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+Shell                    4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+```
+
+
+
+
+ Last Updated on 14-12-2026 08:07 UTC
 <!--END_SECTION:readmeMetrics-->
