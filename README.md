@@ -28,15 +28,15 @@ No Activity Tracked This Week
 **I Mostly Code in TeX** 
 
 ```text
-TypeScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Shell                    4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+TypeScript               5 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Shell                    4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
 ```
 
 
 
 
- Last Updated on 25-12-2026 04:14 UTC
+ Last Updated on 26-12-2026 04:12 UTC
 <!--END_SECTION:readmeMetrics-->
